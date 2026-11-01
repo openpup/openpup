@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 本仓库已归档，最后的开源版本是 v0.2.2。This repository is archived; v0.2.2 is the last open-source release.
+
 <div align="center">
 
 <h1>
